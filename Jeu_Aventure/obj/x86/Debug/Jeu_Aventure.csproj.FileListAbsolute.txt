@@ -1,0 +1,37 @@
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form1.resources
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Properties.Resources.resources
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csproj.GenerateResource.Cache
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.exe
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.pdb
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.exe
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.pdb
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form2.resources
+F:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csprojResolveAssemblyReference.cache
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.exe
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.pdb
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.exe
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.pdb
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csprojResolveAssemblyReference.cache
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form1.resources
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form2.resources
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Properties.Resources.resources
+H:\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csproj.GenerateResource.Cache
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.exe
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.pdb
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.exe
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.pdb
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csprojResolveAssemblyReference.cache
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form1.resources
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form2.resources
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Properties.Resources.resources
+U:\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csproj.GenerateResource.Cache
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.exe
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\bin\Debug\Jeu_Aventure.pdb
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csprojAssemblyReference.cache
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form1.resources
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Form2.resources
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.Properties.Resources.resources
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csproj.GenerateResource.cache
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.csproj.CoreCompileInputs.cache
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.exe
+U:\5e secondaire\Projets Winform\Jeu_Aventure\Jeu_Aventure\Jeu_Aventure\obj\x86\Debug\Jeu_Aventure.pdb

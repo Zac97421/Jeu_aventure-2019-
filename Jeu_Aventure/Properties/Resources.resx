@@ -1,0 +1,481 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Right-Walking16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking13.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking13.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking17.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle9.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking14.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking13.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking17.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking12.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking00" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking00.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking15.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking15.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking00" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking00.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking12.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking14.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle00" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle00.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking17.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking15.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle5.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle7.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking12.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing00" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing00.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle8.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing00" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing00.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Right_Walking04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Right_Walking04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking14.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking00" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking00.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Slashing04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Slashing04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Walking01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Walking01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Walking10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Walking10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right-Idle0" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right-Idle0.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Right_Slashing01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Right_Slashing01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Left_Idle05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Left_Idle05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking00" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking00.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking12.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking13.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking14.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking15.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="E_Left_Walking17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\E_Left_Walking17.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

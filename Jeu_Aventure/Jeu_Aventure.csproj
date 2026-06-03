@@ -1,0 +1,457 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4E768FAC-1AB9-4328-AFBC-3505D84888C3}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Jeu_Aventure</RootNamespace>
+    <AssemblyName>Jeu_Aventure</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle0.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Idle11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right-Walking17.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Walking17.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Idle11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_Slashing11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_Slashing11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Right_Walking17.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E_Left_Walking17.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
